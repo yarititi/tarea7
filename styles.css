@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-container {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 2rem;
+    max-width: 700px;
+    background: #fff;
+}
+
+.profile-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.form-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #222;
+}
+
+input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    border: 1.5px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #6a25eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Campo con error */
+.error {
+    border-color: #dc2626;
+    background: #fff5f5;
+}
+
+.error-msg {
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: -0.4rem;
+    margin-bottom: 0.4rem;
+}
+
+/* Input con ícono */
+.input-icon {
+    position: relative;
+}
+
+.input-icon .icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    opacity: 0.6;
+}
+
+/* Botón principal */
+.btn {
+    margin-top: 0.8rem;
+    background:  #9c5eff;
+    color: #fff;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: #222;
+}
+
+/* Sección derecha */
+.form-right {
+    background: #f4f4f4;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.progress-circle {
+    width: 100px;
+    margin: 0 auto;
+}
+
+svg {
+    width: 100%;
+    height: auto;
+}
+
+.bg {
+    fill: none;
+    stroke: #ddd;
+    stroke-width: 2.5;
+}
+
+.meter {
+    fill: none;
+    stroke: #9c5eff;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+}
+
+.percentage {
+    font-size: 10px;
+    text-anchor: middle;
+    fill: #9c5eff;
+    font-weight: 600;
+}
+
+/* Lista de tareas */
+h3 {
+    margin: 0.5rem 0;
+    font-size: 14px;
+    color: #222;
+    font-weight: 600;
+}
+
+.tasks {
+    list-style: none;
+    font-size: 13px;
+    color: #333;
+    text-align: left;
+    margin-top: 0.5rem;
+}
+
+.tasks li {
+    margin-bottom: 0.3rem;
+}
+
+.tasks .done {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .profile-form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-right {
+        margin-top: 1rem;
+    }
+}

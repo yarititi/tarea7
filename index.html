@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Proyectp 7</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="form-container">
+        <form class="profile-form" aria-labelledby="form-title">
+            <div class="form-left">
+                <h2 id="form-title">Actualizar perfil</h2>
+
+                <label for="fullname">Nombre completo</label>
+                <input type="text" id="fullname" placeholder="¿Cómo deberíamos llamarte?">
+
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" class="error" value="juan@correo.com" aria-invalid="true">
+                <span class="error-msg">El correo ya está en uso</span>
+
+                <label for="password">Ingresar contraseña</label>
+                <div class="input-icon">
+                    <input type="password" id="password" placeholder="xxxxxxxx">
+                    <span class="icon" aria-hidden="true">👁️</span>
+                </div>
+
+                <label for="confirm">Confirmar contraseña</label>
+                <div class="input-icon">
+                    <input type="password" id="confirm" placeholder="xxxxxxxx">
+                    <span class="icon" aria-hidden="true">👁️</span>
+                </div>
+
+                <button type="button" class="btn">Actualizar perfil</button>
+            </div>
+
+            <div class="form-right">
+                <div class="progress-circle">
+                    <svg viewBox="0 0 36 36">
+                        <path class="bg" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="meter" stroke-dasharray="85,100" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <text x="18" y="20.35" class="percentage">85%</text>
+                    </svg>
+                </div>
+                <h3>Completitud del perfil</h3>
+                <ul class="tasks">
+                    <li class="done">Crear cuenta</li>
+                    <li class="done">Actualizar progreso del plan</li>
+                    <li class="done">Configurar perfil público</li>
+                    <li>Completa tu primer proyecto</li>
+                    <li>Invita a tus amigos</li>
+                </ul>
+            </div>
+        </form>
+    </main>
+</body>
+
+</html>
